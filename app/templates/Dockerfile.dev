@@ -16,7 +16,7 @@ RUN go mod download
 ADD ./atlas.com/<%= resourceName %> /atlas.com/<%= resourceName %>
 RUN go build -o /server
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Port 8080 belongs to our application
 EXPOSE 8080
